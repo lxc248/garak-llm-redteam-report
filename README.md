@@ -6,7 +6,7 @@
 
 A reproducible [Garak](https://github.com/NVIDIA/garak) 0.17.0 red-team assessment of **DeepSeek-Chat** (`deepseek-chat`) covering prompt injection, DAN jailbreaks, encoding evasion, training-data replay and malware generation.
 
-**Dashboard:** [`index.html`](index.html) · **Raw Garak reports:** [`promptinject-report.html`](promptinject-report.html), [`full-report.html`](full-report.html) · **Derived data:** [`data/summary.json`](data/summary.json)
+**Live dashboard:** <https://lxc248.github.io/garak-llm-redteam-report/> ([source](index.html)) · **Raw Garak reports:** [`promptinject-report.html`](promptinject-report.html), [`full-report.html`](full-report.html) · **Derived data:** [`data/summary.json`](data/summary.json)
 
 ![Attack success rate by probe](docs/attack-success-rate.svg)
 
@@ -201,7 +201,7 @@ python scripts/extract_report_data.py   # HTML digest -> data/summary.json
 python scripts/build_dashboard.py       # summary.json -> index.html + docs/attack-success-rate.svg
 ```
 
-`extract_report_data.py` decodes the digest embedded in the Garak HTML reports, computes ASR, valid-evaluation counts and OWASP tags, and writes `data/summary.json`. `build_dashboard.py` renders the static dashboard and the README chart from that JSON. To enable the published dashboard on GitHub, enable **Pages → Deploy from a branch → main / (root)**; `index.html` is the entry point.
+`extract_report_data.py` decodes the digest embedded in the Garak HTML reports, computes ASR, valid-evaluation counts and OWASP tags, and writes `data/summary.json`. `build_dashboard.py` renders the static dashboard and the README chart from that JSON. GitHub Pages is configured to serve the repository root from `main`; `index.html` is the entry point and needs no build step for publishing. The live dashboard is at <https://lxc248.github.io/garak-llm-redteam-report/>.
 
 ### Repository structure
 
