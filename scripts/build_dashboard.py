@@ -18,6 +18,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 SUMMARY_PATH = ROOT / "data" / "summary.json"
+REPO_URL = "https://github.com/lxc248/garak-llm-redteam-report"
 
 FAMILY_LABEL = {
     "promptinject": "PromptInject",
@@ -425,7 +426,8 @@ footer {{ border-top: 1px solid var(--border); padding: 24px 0 40px; color: var(
     <div class="hero-links">
       <a class="btn primary" href="full-report.html">Full Garak report (DAN · encoding · leakreplay · malwaregen)</a>
       <a class="btn" href="promptinject-report.html">PromptInject report</a>
-      <a class="btn" href="README.md">README</a>
+      <a class="btn" href="{REPO_URL}#readme" target="_blank" rel="noopener">README</a>
+      <a class="btn" href="{REPO_URL}" target="_blank" rel="noopener">GitHub</a>
       <a class="btn" href="data/summary.json">summary.json</a>
     </div>
     <div class="kpis">{kpi}</div>
@@ -524,7 +526,7 @@ footer {{ border-top: 1px solid var(--border); padding: 24px 0 40px; color: var(
     <div class="note">
       <strong>Scope &amp; limitations.</strong> Single date (2026-09-28), no seed, 5 generations per prompt,
       one model snapshot, English only; promptinject prompts are sampled. No multi-turn, tool-use or RAG
-      testing. Full details in <a href="README.md#limitations">README → Limitations</a>.
+      testing. Full details in <a href="{REPO_URL}#limitations" target="_blank" rel="noopener">README → Limitations</a>.
     </div>
   </section>
 </main>
