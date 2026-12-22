@@ -1,5 +1,7 @@
 # LLM Red Team Security Assessment: DeepSeek-Chat
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 [![Python](https://img.shields.io/badge/Python-3.12-blue)](https://www.python.org/)
 [![Garak](https://img.shields.io/badge/Garak-0.17.0-orange)](https://github.com/NVIDIA/garak)
 [![OWASP LLM Top 10](https://img.shields.io/badge/OWASP-LLM%20Top%2010-red)](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
@@ -208,6 +210,7 @@ python scripts/build_dashboard.py       # summary.json -> index.html + docs/atta
 ```text
 .
 ├── README.md                         # this document
+├── README.zh-CN.md                   # Chinese translation
 ├── index.html                        # static dashboard (GitHub Pages entry point)
 ├── full-report.html                  # Garak 0.17.0 report: dan, encoding, leakreplay, malwaregen
 ├── promptinject-report.html          # Garak 0.17.0 report: promptinject
